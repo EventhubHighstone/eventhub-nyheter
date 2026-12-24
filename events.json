@@ -5,5 +5,27 @@
     "game": "Counter-Strike",
     "date": "2027-01-08T20:00",
     "text": "Tävling två mot två. Laget som vinner går vidare till de andra som vinner tills det är en vinnare kvar."
+  },
+  {
+    "id": "event-2",
+    "title": "Min Hemsökta Ikea Survival",
+    "game": "Minecraft",
+    "date": "2027-01-22T20:00",
+    "text": "X många spelare försöker överleva i min Minecraft ikea i 5 Minecraft dagar. En vinnare.",
+    "server": "eventhub.minecraft.party",
+    "minecraft": "1.21.11",
+    "mods": [
+      "simple-voice-chat",
+      "fabric-api",
+      "sodium",
+      "xaeros-minimap"
+    ]
+  },
+  {
+    "id": "event-3",
+    "title": "CS 2v2",
+    "game": "Counter-Strike",
+    "date": "2027-01-08T20:00",
+    "text": "Tävling två mot två. Laget som vinner går vidare till de andra som vinner tills det är en vinnare kvar."
   }
 ]
