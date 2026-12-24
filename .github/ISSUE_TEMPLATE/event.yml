@@ -1,6 +1,5 @@
 name: Nytt event
 description: Lägg till ett event i EventHub Launcher
-title: ""
 body:
   - type: markdown
     attributes:
