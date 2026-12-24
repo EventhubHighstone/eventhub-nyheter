@@ -26,7 +26,7 @@ function parseDate(date, time) {
 
 async function parseMods(text, version, fetch) {
   const mods = text.split(/[,\n]/).map(m => m.trim()).filter(Boolean)
-    .map(m => (/modrinth\.com\/[a-z]+\/([^/?#\s]+)/i.exec(m) || [, m.toLowerCase().replace(/\s+/g, "-")])[1]);
+    .map(m => (/modrinth\.com\/[a-z]+\/([^/?#\s]+)/i.exec(m) || [, m.toLowerCase().replace(/[^a-z0-9\s._+-]/g, "").replace(/\s+/g, "-")])[1]);
   if (mods.length && !/^\d+(\.\d+)+$/.test(version)) throw new Error("Fyll i Minecraft-version, till exempel 1.21.1.");
   for (const mod of mods) {
     if (!/^[A-Za-z0-9][\w.+-]*$/.test(mod)) throw new Error(`Modnamnet "${mod}" stämmer inte.`);
