@@ -1,0 +1,45 @@
+name: Nytt event
+description: Lägg till ett event i EventHub Launcher
+title: ""
+body:
+  - type: markdown
+    attributes:
+      value: "**Skriv eventets namn i rubriken högst upp.** Allt du fyller i här syns för alla."
+  - type: input
+    attributes:
+      label: Spel
+      placeholder: Minecraft
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Datum
+      description: "År-månad-dag"
+      placeholder: "2027-01-08"
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Tid
+      description: "Lämna tomt om tiden inte är bestämd."
+      placeholder: "20:00"
+  - type: textarea
+    attributes:
+      label: Beskrivning
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Serveradress
+      description: "Valfritt."
+      placeholder: "play.example.com"
+  - type: input
+    attributes:
+      label: Minecraft-version
+      description: "Bara för Minecraft med mods."
+      placeholder: "1.21.1"
+  - type: input
+    attributes:
+      label: Mods
+      description: "Bara för Minecraft. Namn eller länkar från modrinth.com, med komma emellan."
+      placeholder: "Simple Voice Chat, Sodium"
