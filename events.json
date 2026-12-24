@@ -1,0 +1,29 @@
+[
+  {
+    "id": "hunger-games-1",
+    "title": "Hunger Games med voice chat",
+    "game": "Minecraft",
+    "date": "2027-01-16T19:00",
+    "text": "Sista spelaren kvar vinner. Du hör bara dem som är nära dig, så prata tyst.",
+    "server": "play.example.com",
+    "minecraft": "1.21.1",
+    "mods": ["simple-voice-chat", "fabric-api"]
+  },
+  {
+    "id": "rocket-league-2v2",
+    "title": "2v2-cup",
+    "game": "Rocket League",
+    "date": "2027-01-23T18:00",
+    "text": "Hitta en lagkamrat och anmäl er i Discord. Inget behöver laddas ner."
+  },
+  {
+    "id": "survival-race-1",
+    "title": "Först till Ender Dragon",
+    "game": "Minecraft",
+    "date": "2027-01-30T17:00",
+    "text": "Lag om tre, ny värld, inga regler om vägen dit. Först att besegra draken vinner.",
+    "server": "play.example.com",
+    "minecraft": "1.21.1",
+    "mods": ["simple-voice-chat", "appleskin", "sodium"]
+  }
+]
