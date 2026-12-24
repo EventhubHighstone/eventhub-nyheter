@@ -5,5 +5,17 @@
     "game": "Counter-Strike",
     "date": "2027-01-08T20:00",
     "text": "Tävling två mot två. Laget som vinner går vidare till de andra som vinner tills det är en vinnare kvar."
+  },
+  {
+    "id": "event-1",
+    "title": "TEST - tas bort strax",
+    "game": "Minecraft",
+    "date": "2027-12-31T20:00",
+    "text": "Bara ett test av formuläret.",
+    "minecraft": "1.21.1",
+    "mods": [
+      "simple-voice-chat",
+      "sodium"
+    ]
   }
 ]
